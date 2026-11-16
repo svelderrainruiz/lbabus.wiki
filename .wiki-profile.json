@@ -1,0 +1,30 @@
+{
+  "schema": "rsr/wiki-profile@1",
+  "scopes": [
+    {
+      "scope": "software",
+      "directory": "software-requirements",
+      "idPrefix": "LBA-REQ",
+      "sections": [
+        "Requirement",
+        "Rationale",
+        "Acceptance Criteria",
+        "Change Guidance",
+        "Area",
+        "Source",
+        "TestID",
+        "CodeRef",
+        "Status"
+      ]
+    },
+    {
+      "scope": "test",
+      "directory": "tests",
+      "idPrefix": "T",
+      "sections": [
+        "Stimulus",
+        "Required observation"
+      ]
+    }
+  ]
+}
