@@ -1,5 +1,5 @@
 {
-  "schema": "rsr/wiki-profile@1",
+  "schema": "rsr/wiki-profile@2",
   "scopes": [
     {
       "scope": "software",

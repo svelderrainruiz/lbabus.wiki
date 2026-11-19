@@ -1,8 +1,8 @@
 # lbabus
 
 `lbabus` is the coordination bus CLI of the LabVIEW Benchmark Actor (LBA) ecosystem. This wiki holds its
-requirements under the ecosystem wiki standard (`rsr/ecosystem-wiki-standard@2`), with the profile in
-`.wiki-profile.json`.
+requirements under the ecosystem wiki standard (`rsr/ecosystem-wiki-standard@8`), with the profile in
+`.wiki-profile.json` (`rsr/wiki-profile@2`).
 
 ## Requirements
 
@@ -21,4 +21,4 @@ a file of lbabus's code (`tools/collab-cli/`). Each keeps its LBA ID and LBA's t
 | [[LBA-REQ-098]] | Signed autonomous actor protocol | [[T-098]] | Proven |
 | [[LBA-REQ-099]] | Persistent lbabus autonomous actor service | [[T-099]] | Proven |
 
-Each test page is a stub until lbabus defines the test.
+Each test page runs lbabus's Docker CI harness (`tools/collab-cli/ci`) at lbabus `4994824f6a79f48be8bbd6f3f1bf6aa7f1351a73` and lists its cases. The harness does not yet verify any of these requirements, so each page declares its requirement as not verified here. The `Status` column and each requirement page's `Status` section are LBA's status for the requirement, allocated with its text; this wiki does not claim it.
